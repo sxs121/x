@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Animation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet" />
+</style>
+</head>
+<body>
+    </div>
+    <audio autoplay loop>
+        <source src="https://b.top4top.io/m_3763xgcdu1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            font-family: 'Orbitron', sans-serif;
+            color: white;
+            text-align: center;
+            background-image: url('https://cdn.discordapp.com/attachments/1318563877281337417/1405509215711400029/-_Google_Search_-_Google_Chrome_20_02_47_12_17_09_.png?ex=689f15f6&is=689dc476&hm=c8b995ac018f01a347b935cd959952ccc98c4c13e74469773f917747d3a70dcc&');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .overlay {
+            background-color: rgba(0,0,0,0.8);
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .content {
+            position: relative;
+            top: 50%;
+            transform: translateY(-50%);
+            padding: 20px;
+            z-index: 10;
+        }
+
+        .video-container {
+            margin-bottom: 20px;
+        }
+
+        .video-container video {
+            max-width: 500px;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #fff;
+            text-shadow: 0 0 15px #fff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        a.button {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 8px;
+            border: 1px solid #888;
+            background: rgba(0,0,0,0.6);
+            color: #fff;
+            text-decoration: none;
+            font-size: 1em;
+            border-radius: 5px;
+        }
+
+        a.button:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: white;
+            font-size: 1em;
+            opacity: 0.8;
+            animation: fall linear infinite;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+            z-index: 5;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="content">
+            <div class="video-container">
+                <video autoplay loop muted playsinline>
+                    <source src="https://g.top4top.io/m_3569h5zq51.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <h1>H2cked By Salman - Al3dwani </h1>
+            <p>Want AntiCheat ? Call Me</p>
+            <br>
+        </div>
+    </div>
+
+    <script>
+        function createSnowflake() {
+            const snowflake = document.createElement('div');
+            snowflake.classList.add('snowflake');
+            snowflake.innerHTML = '❄';
+            snowflake.style.left = Math.random() * 100 + 'vw';
+            snowflake.style.animationDuration = Math.random() * 3 + 5 + 's';
+            snowflake.style.opacity = Math.random() * 0.6 + 0.4;
+            snowflake.style.fontSize = Math.random() * 1 + 0.5 + 'em';
+            
+            document.body.appendChild(snowflake);
+
+            setTimeout(() => {
+                snowflake.remove();
+            }, 8000);
+        }
+
+        setInterval(createSnowflake, 200);
+
+        for (let i = 0; i < 50; i++) {
+            setTimeout(createSnowflake, i * 100);
+        }
+    </script>
+</body>
+</html>
